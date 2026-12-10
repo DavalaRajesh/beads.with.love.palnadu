@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover handmade and personalised bead bracelets from Beads With Love Palnadu. Little beads, big feelings.">
+  <meta name="theme-color" content="#fff8f6">
+  <title>Beads With Love Palnadu | Handmade with love</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Handmade with love in Palnadu, Andhra Pradesh <span>♡</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Beads With Love home">
+      <img src="assets/logo.svg" alt="" width="42" height="42">
+      <span><strong>Beads With Love</strong><small>PALNADU</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#custom">Customise</a><a href="#story">Our story</a>
+    </nav>
+    <button class="cart-trigger" id="openCart" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">SMALL DETAILS. BIG LOVE.</p>
+        <h1>Little beads,<br><em>big feelings.</em></h1>
+        <p class="hero-text">Colourful handmade bracelets and personalised little treasures, created to celebrate your people, your style and your special moments.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#shop">Explore the collection <span>↗</span></a><a class="text-link" href="#custom">Make it personal</a></div>
+        <div class="hero-note"><span class="heart-dot">♥</span> Thoughtful gifts, made just for you</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob"></div>
+        <div class="hero-photo-frame">
+          <img id="heroProductImage" src="assets/your-bracelet-photo.webp" alt="Colourful handmade bead bracelets" onerror="this.style.display='none';document.getElementById('heroFallback').hidden=false">
+          <div id="heroFallback" class="photo-fallback" hidden><span>♡</span><b>A little colour<br>goes a long way</b></div>
+        </div>
+        <div class="floating-note">made with<br><b>love ♡</b></div>
+        <div class="sparkle sparkle-one">✳</div><div class="sparkle sparkle-two">✦</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Store highlights">
+      <div><span>♡</span> Made with care</div><div><span>✿</span> Personalised designs</div><div><span>✉</span> Easy WhatsApp ordering</div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">THE LITTLE THINGS COLLECTION</p>
+        <h2>Find your happy colour</h2>
+        <p>Pick a favourite, or dream up something completely your own.</p>
+      </div>
+      <div class="shop-tools">
+        <div class="category-tabs" id="categoryTabs" aria-label="Filter products"></div>
+        <div class="shop-controls">
+          <label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search the collection…" aria-label="Search products"></label>
+          <select id="sortProducts" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="catalog-note">Product photos and prices shown are starter content. Please confirm availability and final price with us on WhatsApp.</p>
+    </section>
+
+    <section class="custom-section" id="custom">
+      <div class="custom-inner">
+        <div class="custom-illustration"><div class="custom-circle"><span>YOUR</span><b>kind<br>of lovely</b><span>♡</span></div><i class="bead bead-a"></i><i class="bead bead-b"></i><i class="bead bead-c"></i></div>
+        <div class="custom-copy">
+          <p class="eyebrow">A LITTLE SOMETHING THAT'S ALL YOU</p>
+          <h2>Dream it.<br><em>We'll bead it.</em></h2>
+          <p>Have a name, colour combination or special idea in mind? Tell us what you’re imagining and we’ll discuss a custom design with you.</p>
+          <form id="customForm" class="custom-form">
+            <label for="customName">Name or word for the bracelet</label><input id="customName" maxlength="24" placeholder="e.g. Ananya" required>
+            <div class="form-row">
+              <div><label for="customColours">Colour preference</label><select id="customColours"><option>Pastel mix</option><option>Pink & lavender</option><option>Blue & aqua</option><option>Rainbow</option><option>My own combination</option></select></div>
+              <div><label for="customStyle">Design</label><select id="customStyle"><option>Name bracelet</option><option>Heart bracelet</option><option>Friendship pair</option><option>Other customised jewellery</option></select></div>
+            </div>
+            <label for="customNotes">Anything else? (optional)</label><textarea id="customNotes" rows="3" placeholder="Share your idea, size or special details…"></textarea>
+            <button class="button button-dark" type="submit">Send custom request on WhatsApp ↗</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section section-wrap" id="story">
+      <div class="story-image"><img src="assets/your-bracelet-photo.webp" alt="Handmade bead jewellery from Beads With Love" onerror="this.style.display='none';this.parentElement.classList.add('story-placeholder')"><span>little things,<br>lots of love ♡</span></div>
+      <div class="story-copy"><p class="eyebrow">A SMALL BUSINESS WITH A BIG HEART</p><h2>Made to make<br><em>someone smile.</em></h2><p>Beads With Love Palnadu is a little creative corner for colourful bead bracelets and personalised jewellery. Whether it’s a treat for yourself, a friendship keepsake or a thoughtful gift, we love helping you make it personal.</p><a class="text-link" href="https://www.instagram.com/beads.with.love.palnadu/" target="_blank" rel="noopener">Follow our little journey on Instagram ↗</a></div>
+    </section>
+
+    <section class="instagram-band">
+      <p class="eyebrow">MORE COLOUR. MORE LOVE.</p><h2>Come say hello on Instagram</h2><p>See new designs, behind-the-scenes moments and our latest creations.</p><a class="button button-primary" href="https://www.instagram.com/beads.with.love.palnadu/" target="_blank" rel="noopener">Follow @beads.with.love.palnadu ↗</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a class="brand footer-brand" href="#home"><img src="assets/logo-light.svg" alt="" width="42" height="42"><span><strong>Beads With Love</strong><small>PALNADU</small></span></a><p>Little beads, big feelings.<br>Handmade with love in Palnadu, Andhra Pradesh.</p><a href="https://www.instagram.com/beads.with.love.palnadu/" target="_blank" rel="noopener">Instagram ↗</a></div>
+    <div class="footer-bottom"><span>© <span id="currentYear"></span> Beads With Love Palnadu</span><span>Made with ♡</span></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="icon-button" id="closeCart" aria-label="Close bag">×</button></div>
+    <div class="cart-lines" id="cartLines"></div>
+    <div class="checkout-area">
+      <div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+      <p class="small-print">Delivery charges and final availability will be confirmed before your order is accepted.</p>
+      <form id="checkoutForm">
+        <label for="buyerName">Your name</label><input id="buyerName" autocomplete="name" placeholder="Full name" required>
+        <label for="buyerPhone">Mobile number</label><input id="buyerPhone" type="tel" autocomplete="tel" placeholder="10-digit mobile number" pattern="[0-9+\s-]{10,16}" required>
+        <label for="buyerAddress">Delivery address & pincode</label><textarea id="buyerAddress" rows="2" autocomplete="street-address" placeholder="House, street, village/town, district, state and pincode" required></textarea>
+        <label for="paymentChoice">Preferred payment method</label><select id="paymentChoice"><option>UPI (details to be shared after confirmation)</option><option>Cash on Delivery (subject to availability)</option><option>Payment link (to be shared after confirmation)</option></select>
+        <label for="orderNotes">Order notes (optional)</label><textarea id="orderNotes" rows="2" placeholder="Gift note, size or other details"></textarea>
+        <button class="button button-dark checkout-button" type="submit">Send order on WhatsApp ↗</button>
+      </form>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
